@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Working_Time__c</fullName>
+    <label>Working Time</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>true</sorted>
+            <value>
+                <fullName>Flexible Hours</fullName>
+                <default>false</default>
+                <label>Flexible Hours</label>
+            </value>
+            <value>
+                <fullName>Fulltime</fullName>
+                <default>false</default>
+                <label>Fulltime</label>
+            </value>
+            <value>
+                <fullName>Night Work</fullName>
+                <default>false</default>
+                <label>Night Work</label>
+            </value>
+            <value>
+                <fullName>Parttime</fullName>
+                <default>false</default>
+                <label>Parttime</label>
+            </value>
+            <value>
+                <fullName>Remote Work</fullName>
+                <default>false</default>
+                <label>Remote Work</label>
+            </value>
+            <value>
+                <fullName>Shift Work</fullName>
+                <default>false</default>
+                <label>Shift Work</label>
+            </value>
+            <value>
+                <fullName>Weekend Work</fullName>
+                <default>false</default>
+                <label>Weekend Work</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>
